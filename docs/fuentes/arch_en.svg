@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 965 640" width="174mm" font-family="Inter, DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="mv" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b3261e"/></marker>
+    <marker id="ma" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e6b9e"/></marker>
+    <marker id="mc" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6b6b6b"/></marker>
+    <marker id="mk" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#7b3fa0"/></marker>
+    <marker id="mg" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e7d32"/></marker>
+  </defs>
+  <style>
+    .ps{fill:#f3e3e0;stroke:#7a0c0c;stroke-width:2}
+    .pl{fill:#fbf7f6;stroke:#b9a9a6;stroke-width:1.5;stroke-dasharray:6 4}
+    .bd{fill:#f1eeed;stroke:#2a0707;stroke-width:1.5;stroke-dasharray:3 3}
+    .hard{fill:#ffffff;stroke:#7a0c0c;stroke-width:1.5}
+    .xil{fill:#fdeceb;stroke:#b3261e;stroke-width:1.5}
+    .dig{fill:#fff3dc;stroke:#c77700;stroke-width:1.5}
+    .own{fill:#e7f4e8;stroke:#2e7d32;stroke-width:1.5}
+    .brd{fill:#2a0707;stroke:#2a0707}
+    .t{font-size:13px;fill:#1d1d1f;font-weight:600}
+    .s{font-size:10.5px;fill:#555}
+    .w{font-size:12.5px;fill:#fff;font-weight:600}
+    .ws{font-size:10px;fill:#f0c9c1}
+    .h{font-size:12px;fill:#7a0c0c;font-weight:700;letter-spacing:1px}
+    .hb{font-size:12px;fill:#2a0707;font-weight:700;letter-spacing:1px}
+    .lbl{font-size:10.5px;fill:#444;font-style:italic}
+    .lv{stroke:#b3261e;stroke-width:2;fill:none;marker-end:url(#mv)}
+    .la{stroke:#2e6b9e;stroke-width:2;fill:none;marker-end:url(#ma)}
+    .li{stroke:#2e6b9e;stroke-width:1.8;fill:none;stroke-dasharray:6 3;marker-end:url(#ma)}
+    .lc{stroke:#6b6b6b;stroke-width:1.6;fill:none;marker-end:url(#mc)}
+    .lk{stroke:#7b3fa0;stroke-width:1.6;fill:none;stroke-dasharray:4 3;marker-end:url(#mk)}
+    .lg{stroke:#2e7d32;stroke-width:1.8;fill:none;marker-end:url(#mg)}
+    .lt{font-size:11.5px;fill:#1d1d1f}
+    .ltit{font-size:11px;fill:#7a0c0c;font-weight:700;letter-spacing:0.8px}
+  </style>
+
+  <!-- ============================ PS ============================ -->
+  <rect x="10" y="10" width="230" height="500" rx="10" class="ps"/>
+  <text x="25" y="34" class="h">PS (ARM CORTEX-A9)</text>
+  <rect x="25" y="48" width="200" height="54" rx="6" class="hard"/><text x="38" y="70" class="t">CPU 650 MHz</text><text x="38" y="88" class="s">DOOM + bare-metal port</text>
+  <rect x="25" y="112" width="200" height="44" rx="6" class="hard"/><text x="38" y="132" class="t">DDR 512 MB</text><text x="38" y="148" class="s">framebuffers, 64 MB heap</text>
+  <rect x="25" y="166" width="95" height="44" rx="6" class="hard"/><text x="35" y="186" class="t">UART0</text><text x="35" y="202" class="s">console / keys</text>
+  <rect x="130" y="166" width="95" height="44" rx="6" class="hard"/><text x="140" y="186" class="t">SD0</text><text x="140" y="202" class="s">WAD (FatFs)</text>
+  <rect x="25" y="220" width="95" height="44" rx="6" class="hard"/><text x="35" y="240" class="t">FCLK0</text><text x="35" y="256" class="s">100 MHz → PL</text>
+  <rect x="130" y="220" width="95" height="44" rx="6" class="hard"/><text x="140" y="240" class="t">S_AXI_HP0</text><text x="140" y="256" class="s">PL reads DDR</text>
+  <rect x="25" y="290" width="95" height="44" rx="6" class="hard"/><text x="35" y="310" class="t">I2C0</text><text x="35" y="326" class="s">over EMIO</text>
+  <rect x="130" y="290" width="95" height="44" rx="6" class="hard"/><text x="140" y="310" class="t">M_AXI_GP0</text><text x="140" y="326" class="s">PS controls PL</text>
+
+  <!-- ============================ PL ============================ -->
+  <rect x="260" y="10" width="540" height="500" rx="10" class="pl"/>
+  <text x="275" y="34" class="h">PL (PROGRAMMABLE LOGIC)</text>
+
+  <!-- Video row -->
+  <rect x="275" y="60" width="120" height="54" rx="6" class="xil"/><text x="287" y="82" class="t">AXI VDMA</text><text x="287" y="100" class="s">reads framebuffer</text>
+  <rect x="415" y="60" width="105" height="54" rx="6" class="xil"/><text x="425" y="82" class="t">Subset Conv.</text><text x="425" y="100" class="s">32 → 24 bits</text>
+  <rect x="540" y="60" width="125" height="54" rx="6" class="xil"/><text x="550" y="82" class="t">AXIS → Video</text><text x="550" y="100" class="s">Video Out</text>
+  <rect x="685" y="60" width="100" height="54" rx="6" class="dig"/><text x="697" y="82" class="t">rgb2dvi</text><text x="697" y="100" class="s">TMDS encoding</text>
+  <path d="M395,87 L413,87" class="lv"/>
+  <path d="M520,87 L538,87" class="lv"/>
+  <path d="M665,87 L683,87" class="lv"/>
+
+  <!-- Tiempos y relojes de vídeo -->
+  <rect x="540" y="150" width="125" height="44" rx="6" class="xil"/><text x="550" y="170" class="t">VTC</text><text x="550" y="186" class="s">720p timing</text>
+  <rect x="685" y="150" width="100" height="44" rx="6" class="xil"/><text x="695" y="170" class="t">Clocking Wiz.</text><text x="695" y="186" class="s">74.25 / 371.25</text>
+  <path d="M602,150 L602,116" class="lk"/>
+  <path d="M735,150 L735,116" class="lk"/>
+  <path d="M685,180 L667,180" class="lk"/>
+
+  <!-- AXI-Lite control -->
+  <rect x="275" y="290" width="110" height="44" rx="6" class="xil"/><text x="285" y="310" class="t">Interconnect</text><text x="285" y="326" class="s">AXI-Lite</text>
+  <path d="M225,312 L273,312" class="lc"/>
+  <path d="M330,290 L330,116" class="lc"/>
+  <path d="M385,300 L398,300 L398,262 L413,262" class="lc"/>
+  <path d="M385,324 L406,324 L406,400 L413,400" class="lc"/>
+
+  <!-- Datos de píxeles: DDR -> HP0 -> VDMA -->
+  <path d="M225,242 L250,242 L250,87 L273,87" class="lv"/>
+
+  <!-- GPIO -->
+  <rect x="415" y="240" width="105" height="44" rx="6" class="xil"/><text x="425" y="260" class="t">AXI GPIO</text><text x="425" y="276" class="s">4 buttons</text>
+
+  <!-- Audio -->
+  <rect x="415" y="380" width="120" height="54" rx="6" class="xil"/><text x="425" y="402" class="t">AXI4-Stream</text><text x="425" y="420" class="s">FIFO (4096)</text>
+  <rect x="560" y="380" width="110" height="54" rx="6" class="own"/><text x="570" y="402" class="t">i2s_tx.v</text><text x="570" y="420" class="s">48.828 kHz</text>
+  <path d="M535,407 L558,407" class="la"/>
+
+  <!-- ======================= PLACA PYNQ-Z2 ====================== -->
+  <rect x="815" y="10" width="140" height="500" rx="10" class="bd"/>
+  <text x="827" y="34" class="hb">BOARD</text>
+  <rect x="828" y="60" width="114" height="54" rx="6" class="brd"/><text x="840" y="83" class="w">HDMI OUT</text><text x="840" y="100" class="ws">720p TV</text>
+  <rect x="828" y="150" width="114" height="44" rx="6" class="brd"/><text x="840" y="170" class="w">LD0 / LD1</text><text x="840" y="186" class="ws">debug</text>
+  <rect x="828" y="240" width="114" height="44" rx="6" class="brd"/><text x="840" y="260" class="w">BTN0–BTN3</text><text x="840" y="276" class="ws">push buttons</text>
+  <rect x="828" y="380" width="114" height="54" rx="6" class="brd"/><text x="840" y="402" class="w">ADAU1761</text><text x="840" y="420" class="ws">audio codec</text>
+  <rect x="828" y="456" width="114" height="40" rx="6" class="brd"/><text x="840" y="481" class="w">HP jack</text>
+  <path d="M785,87 L826,87" class="lv"/>
+  <path d="M785,172 L826,172" class="lg"/><text x="789" y="163" class="lbl">locked</text>
+  <path d="M828,262 L522,262" class="lg"/>
+  <path d="M670,400 L826,400" class="la"/><text x="700" y="394" class="lbl">I²S (samples)</text>
+  <path d="M885,434 L885,454" class="la"/>
+  <path d="M72,334 L72,470 L760,470 L760,422 L826,422" class="li"/><text x="300" y="463" class="lbl">I²C (codec configuration)</text>
+
+  <!-- ========================== LEYENDA ========================= -->
+  <line x1="10" y1="525" x2="955" y2="525" stroke="#e2d6d4" stroke-width="1"/>
+  <text x="10" y="547" class="ltit">BLOCK ORIGIN</text>
+  <rect x="10"  y="558" width="22" height="14" rx="3" class="hard"/><text x="38"  y="569" class="lt">Hard PS block (Zynq)</text>
+  <rect x="10"  y="582" width="22" height="14" rx="3" class="xil"/><text x="38"  y="593" class="lt">Xilinx/AMD IP (Vivado catalogue)</text>
+  <rect x="10"  y="606" width="22" height="14" rx="3" class="dig"/><text x="38"  y="617" class="lt">Digilent IP (vivado-library)</text>
+  <rect x="270" y="558" width="22" height="14" rx="3" class="own"/><text x="298" y="569" class="lt">Own design (Verilog)</text>
+  <rect x="270" y="582" width="22" height="14" rx="3" class="brd"/><text x="298" y="593" class="lt">Board component</text>
+
+  <text x="520" y="547" class="ltit">SIGNAL TYPE</text>
+  <path d="M520,565 L556,565" class="lv"/><text x="564" y="569" class="lt">Video (pixels)</text>
+  <path d="M520,589 L556,589" class="la"/><text x="564" y="593" class="lt">Audio (samples)</text>
+  <path d="M520,613 L556,613" class="li"/><text x="564" y="617" class="lt">I²C (configuration)</text>
+  <path d="M730,565 L766,565" class="lc"/><text x="774" y="569" class="lt">AXI-Lite control</text>
+  <path d="M730,589 L766,589" class="lk"/><text x="774" y="593" class="lt">Clock / timing</text>
+  <path d="M730,613 L766,613" class="lg"/><text x="774" y="617" class="lt">Digital I/O</text>
+</svg>

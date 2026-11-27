@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="170mm" font-family="Inter, DejaVu Sans, sans-serif">
+<defs>
+ <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5a1010"/></marker>
+ <marker id="ab" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e6b9e"/></marker>
+</defs>
+<style>
+ .b{fill:#fff;stroke:#7a0c0c;stroke-width:1.5}
+ .ps{fill:#f3e3e0;stroke:#7a0c0c;stroke-width:1.5}
+ .pl{fill:#fdeceb;stroke:#b3261e;stroke-width:1.5}
+ .own{fill:#e7f4e8;stroke:#2e7d32;stroke-width:1.5}
+ .brd{fill:#2a0707;stroke:#2a0707}
+ .t{font-size:13px;fill:#1d1d1f;font-weight:600}
+ .s{font-size:10.5px;fill:#555}
+ .w{font-size:12px;fill:#fff;font-weight:600}
+ .ws{font-size:10px;fill:#f0c9c1}
+ .h{font-size:11.5px;fill:#7a0c0c;font-weight:700;letter-spacing:0.8px}
+ .l{stroke:#5a1010;stroke-width:1.7;fill:none;marker-end:url(#ar)}
+ .lb{stroke:#2e6b9e;stroke-width:1.7;fill:none;marker-end:url(#ab)}
+ .lbd{stroke:#2e6b9e;stroke-width:1.4;fill:none;stroke-dasharray:4 3;marker-end:url(#ab)}
+ .sig{stroke:#1d1d1f;stroke-width:1.6;fill:none}
+ .grid{stroke:#d9cfcd;stroke-width:1;stroke-dasharray:3 3}
+ .lbl{font-size:11px;fill:#444;font-style:italic}
+ .mono{font-size:11px;fill:#1d1d1f;font-family:"DejaVu Sans Mono",monospace}
+</style>
+<rect x="6" y="20" width="132" height="56" rx="6" class="ps"/><text x="15" y="43" class="t">BootROM</text><text x="14" y="62" class="s" font-size="10">reads the boot jumper</text><path d="M138,48 L153,48" class="l"/><rect x="155" y="20" width="132" height="56" rx="6" class="ps"/><text x="164" y="43" class="t">FSBL</text><text x="163" y="62" class="s" font-size="10">in OCM (256 KB)</text><path d="M287,48 L302,48" class="l"/><rect x="304" y="20" width="132" height="56" rx="6" class="ps"/><text x="313" y="43" class="t">ps7_init</text><text x="312" y="62" class="s" font-size="10">clocks, MIO and DDR</text><path d="M436,48 L451,48" class="l"/><rect x="453" y="20" width="132" height="56" rx="6" class="pl"/><text x="462" y="43" class="t">Bitstream → PL</text><text x="461" y="62" class="s" font-size="10">DONE LED lights up</text><path d="M585,48 L600,48" class="l"/><rect x="602" y="20" width="132" height="56" rx="6" class="ps"/><text x="611" y="43" class="t">Doom.elf → DDR</text><text x="610" y="62" class="s" font-size="10">copies the program</text><path d="M734,48 L749,48" class="l"/><rect x="751" y="20" width="132" height="56" rx="6" class="own"/><text x="760" y="43" class="t">main()</text><text x="759" y="62" class="s" font-size="10">starts DOOM</text><text x="12" y="110" class="lbl">Over JTAG, the SDK performs the same steps: ps7_init.tcl, Program FPGA and loading Doom.elf</text></svg>
