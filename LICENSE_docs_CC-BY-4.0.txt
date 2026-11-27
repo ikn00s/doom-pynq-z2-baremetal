@@ -1,0 +1,9 @@
+Documentation of "Freakylab: DOOM on PYNQ-Z2"
+Copyright (c) 2026 Javier Sanchis Muñoz <javio@javio.org>
+
+The lab guide, the source file description and the diagrams (docs folder) are
+distributed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0). They may be copied, adapted and redistributed, including for
+commercial purposes, as long as the author is credited.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode

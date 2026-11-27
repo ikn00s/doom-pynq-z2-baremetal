@@ -1,0 +1,31 @@
+# Datos del juego: no se redistribuyen
+*.WAD
+*.wad
+
+# Vivado
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Xilinx SDK / Vitis
+.metadata/
+RemoteSystemsTempFiles/
+Debug/
+Release/
+bootimage/
+*.elf
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Intermedios de los PDF
+docs/fuentes/*.html
