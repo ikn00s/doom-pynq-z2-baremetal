@@ -1,0 +1,9 @@
+Documentación de "Freakypráctica: DOOM en PYNQ-Z2"
+Copyright (c) 2026 Javier Sanchis Muñoz <javio@javio.org>
+
+El guion de prácticas, la descripción de archivos y los diagramas (carpeta docs)
+se distribuyen bajo la licencia Creative Commons Reconocimiento 4.0 Internacional
+(CC BY 4.0). Pueden copiarse, adaptarse y redistribuirse, también con fines
+comerciales, siempre que se cite al autor.
+
+Texto completo de la licencia: https://creativecommons.org/licenses/by/4.0/legalcode.es
