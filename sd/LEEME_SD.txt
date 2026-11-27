@@ -1,0 +1,21 @@
+CONTENIDO DE LA TARJETA microSD (FAT32)
+=======================================
+
+Etapas 2, 3 y 4 (arranque por JTAG desde el SDK):
+    DOOM1.WAD            <- obligatorio, en la RAÍZ
+
+Etapa 5 (arranque autónomo):
+    BOOT.bin             <- generado con "Create Boot Image"
+    DOOM1.WAD
+
+Doom crea solo, al ejecutarse:
+    .default.cfg         configuración
+    .savegame\           partidas guardadas
+
+Opcional:
+    doomargs.txt         argumentos extra de Doom, p. ej.:  -skill 4 -warp 1 3
+
+IMPORTANTE
+* El sistema de archivos debe ser FAT32 (no exFAT ni NTFS).
+  Tarjetas de más de 32 GB: ver guion, Etapa 0 (diskpart o Rufus).
+* DOOM1.WAD debe pesar 4.196.020 bytes. Si pesa unos 275 KB es una página web, no el juego.

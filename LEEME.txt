@@ -1,0 +1,69 @@
+FREAKYPRÁCTICA: DOOM EN PYNQ-Z2
+Autor: Javier Sanchis Muñoz <javio@javio.org>
+Repositorio: https://github.com/ikn00s/doom-pynq-z2-baremetal (rama "castellano")
+=====================================================================
+
+Descomprime esta carpeta en una ruta CORTA y SIN espacios ni tildes, con este nombre:
+    C:\xil\freakypractica_doom_pynqz2\
+
+Sigue el guion (PDF "Freakypractica_DOOM_PYNQ-Z2_Guion.pdf") etapa por etapa.
+En el guion, cada archivo de esta carpeta se usa en un paso concreto.
+
+CONTENIDO
+---------
+vivado\
+    doom_pynq.xdc        Restricciones (pines) del diseño completo        -> Etapa 1
+    i2s_tx.v             Transmisor I2S en Verilog para el códec          -> Etapa 1
+    System_bd.tcl        Reconstruye el block design (en caso de fallo)  -> Etapa 1
+    ip_repo\             IP rgb2dvi de Digilent + interfaz TMDS           -> Etapa 1
+sdk\
+    doomgeneric\         Código fuente de Doom (doomgeneric), 80 .c + 97 .h -> Etapa 2
+    src_port\            Port a PYNQ-Z2: vídeo, teclado, botones, SD      -> Etapa 2
+    src_sonido\          Módulo de sonido + driver del códec              -> Etapa 4
+pc\
+    keybridge.py         Teclado del PC -> placa                          -> Etapa 3
+    keybridge_joystick.py  Mando (VR-PARK en vertical) + teclado -> placa -> Etapa 3
+docs\
+    Freakypractica_DOOM_PYNQ-Z2_Guion.pdf        Guion de la práctica
+    Freakypractica_DOOM_PYNQ-Z2_Archivos_src.pdf Descripción de los archivos de src
+sd\
+    LEEME_SD.txt         Qué debe contener la tarjeta microSD             -> Etapas 0 y 5
+
+DESCARGAS EXTERNAS (no incluidas)
+---------------------------------
+* Board files PYNQ-Z2 (repositorio del Xilinx University Program):
+  https://github.com/xupsh/pynq-supported-board-file
+  Descarga directa: https://github.com/xupsh/pynq-supported-board-file/archive/master.zip
+  (copiar la carpeta "pynq-z2" en <Vivado>\data\boards\board_files)
+* DOOM1.WAD (shareware v1.9, 4.196.020 bytes, SHA-1 5b2e249b9c5133ec987b3ea77596381dc0d6bc1d):
+  https://www.wad-archive.com/wad/5b2e249b9c5133ec987b3ea77596381dc0d6bc1d/download/DOOM1.WAD
+* Python 3: https://www.python.org/downloads/
+* Paquetes Python:   py -m pip install pygame-ce pyserial
+
+ORIGEN Y LICENCIAS
+------------------
+* Código propio de la práctica (src_port, src_sonido, i2s_tx.v, pc, XDC y Tcl):
+  GNU GPL v2 (LICENSE_GPLv2.txt), la misma licencia que doomgeneric.
+* Documentación (carpeta docs): CC BY 4.0 (LICENSE_docs_CC-BY-4.0.txt).
+* sdk\doomgeneric: doomgeneric (https://github.com/ozkl/doomgeneric),
+  commit e257a09527062bfb986b6e5e0780839b6cbd5b71. Licencia GPLv2.
+  Único cambio: en i_sound.c, #include <SDL_mixer.h> -> #include "SDL_mixer.h".
+* vivado\ip_repo: Digilent vivado-library (rgb2dvi v1.4 + interfaz tmds_v1_0). Licencia MIT.
+* Pines del XDC: base.xdc oficial de PYNQ-Z2 (proyecto Xilinx/PYNQ, BSD-3).
+* Secuencia de configuración del ADAU1761: basada en el driver audio_adau1761 de PYNQ (BSD-3).
+
+AVISO LEGAL
+-----------
+DOOM es una marca registrada de id Software LLC, empresa de ZeniMax Media. Este
+proyecto es independiente y no está afiliado, patrocinado ni respaldado por
+id Software, ZeniMax Media, AMD/Xilinx, Digilent ni TUL. No se incluye ningún
+archivo de datos del juego (WAD). El material se ofrece "tal cual", sin garantía
+de ningún tipo.
+
+USO DE INTELIGENCIA ARTIFICIAL
+------------------------------
+En la elaboración de esta práctica se ha utilizado un asistente de inteligencia
+artificial (Claude, de Anthropic) como apoyo en la escritura del código, la
+redacción de la documentación y la búsqueda de información. La definición de los
+requisitos, las decisiones finales, el montaje y la validación en la placa real,
+la depuración y la revisión de todo el material corresponden al autor.

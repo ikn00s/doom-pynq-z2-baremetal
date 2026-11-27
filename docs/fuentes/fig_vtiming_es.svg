@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="170mm" font-family="Inter, DejaVu Sans, sans-serif">
+<defs>
+ <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5a1010"/></marker>
+ <marker id="ab" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e6b9e"/></marker>
+</defs>
+<style>
+ .b{fill:#fff;stroke:#7a0c0c;stroke-width:1.5}
+ .ps{fill:#f3e3e0;stroke:#7a0c0c;stroke-width:1.5}
+ .pl{fill:#fdeceb;stroke:#b3261e;stroke-width:1.5}
+ .own{fill:#e7f4e8;stroke:#2e7d32;stroke-width:1.5}
+ .brd{fill:#2a0707;stroke:#2a0707}
+ .t{font-size:13px;fill:#1d1d1f;font-weight:600}
+ .s{font-size:10.5px;fill:#555}
+ .w{font-size:12px;fill:#fff;font-weight:600}
+ .ws{font-size:10px;fill:#f0c9c1}
+ .h{font-size:11.5px;fill:#7a0c0c;font-weight:700;letter-spacing:0.8px}
+ .l{stroke:#5a1010;stroke-width:1.7;fill:none;marker-end:url(#ar)}
+ .lb{stroke:#2e6b9e;stroke-width:1.7;fill:none;marker-end:url(#ab)}
+ .lbd{stroke:#2e6b9e;stroke-width:1.4;fill:none;stroke-dasharray:4 3;marker-end:url(#ab)}
+ .sig{stroke:#1d1d1f;stroke-width:1.6;fill:none}
+ .grid{stroke:#d9cfcd;stroke-width:1;stroke-dasharray:3 3}
+ .lbl{font-size:11px;fill:#444;font-style:italic}
+ .mono{font-size:11px;fill:#1d1d1f;font-family:"DejaVu Sans Mono",monospace}
+</style>
+<text x="60" y="30" class="t">Una imagen 720p: 1650 × 750 ciclos de reloj de píxel</text><rect x="60" y="50" width="594" height="270" fill="#ece7e6" stroke="#9a8e8c"/><rect x="60" y="50" width="461" height="259" fill="#1b1414" stroke="#1b1414"/><rect x="118" y="72" width="346" height="216" fill="#fdeceb" stroke="#b3261e" stroke-width="1.5"/><text x="130" y="98" class="t">DOOM 960 × 600</text><text x="70" y="299" class="ws">Zona visible 1280 × 720 · borde negro</text><path d="M60,112 L116,112" class="lb"/><text x="66" y="106" class="ws">160 px</text><path d="M318,50 L318,70" class="lb"/><text x="324" y="66" class="ws">60 líneas</text><text x="666" y="90" class="s">borrado horizontal: 370 ciclos</text><text x="666" y="108" class="mono">110 + 40 + 220</text><path d="M662,86 L581,86" class="lbd"/><text x="666" y="316" class="s">borrado vertical: 30 líneas</text><text x="666" y="334" class="mono">5 + 5 + 20</text><path d="M662,312 L481,315" class="lbd"/><text x="60" y="360" class="t">74,25 MHz ÷ (1650 × 750) = 60 imágenes por segundo</text></svg>
