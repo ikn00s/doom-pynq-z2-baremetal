@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Freakypráctica: DOOM en PYNQ-Z2. Port bare-metal de DOOM a la placa PYNQ-Z2"
+type: software
+authors:
+  - family-names: "Sanchis Muñoz"
+    given-names: "Javier"
+    email: "javio@javio.org"
+repository-code: "https://github.com/ikn00s/doom-pynq-z2-baremetal"
+url: "https://github.com/ikn00s/doom-pynq-z2-baremetal"
+license: GPL-2.0-only
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - DOOM
+  - bare-metal
+  - PYNQ-Z2
+  - Zynq-7000
+  - FPGA
+  - SoC
+  - Verilog
+  - HDMI
+  - I2S
