@@ -46,7 +46,7 @@ vivado/        Hardware: XDC, transmisor I2S (Verilog), script del block design,
 sdk/           Software: doomgeneric, port a PYNQ-Z2 (src_port) y módulo de sonido (src_sonido)
 pc/            Puente teclado / mando (Python) que envía las teclas por la UART
 sd/            Contenido de la tarjeta microSD
-docs/          Guion y descripción de archivos (PDF) y sus fuentes (docs/fuentes)
+docs/          Guion y descripción de archivos (PDF)
 ```
 
 ## Requisitos
@@ -55,18 +55,6 @@ docs/          Guion y descripción de archivos (PDF) y sus fuentes (docs/fuente
 - Placa PYNQ-Z2, tarjeta microSD en FAT32 y televisor o monitor HDMI
 - Python 3 con `pygame-ce` y `pyserial` (para el teclado o el mando)
 - `DOOM1.WAD` (shareware v1.9, 4.196.020 bytes, SHA-1 `5b2e249b9c5133ec987b3ea77596381dc0d6bc1d`). No se incluye; el enlace de descarga está en el guion.
-
-## Regenerar los PDF
-
-```
-pip install weasyprint pyphen
-cd docs/fuentes
-python figs.py
-python build_guion.py
-python build_archivos.py
-```
-
-Los PDF usan las fuentes Inter y DejaVu Sans Mono; si no están instaladas, WeasyPrint las sustituye por otras.
 
 ## Licencias
 
