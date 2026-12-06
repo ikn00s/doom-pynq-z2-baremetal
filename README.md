@@ -44,7 +44,7 @@ vivado/        Hardware: XDC, I2S transmitter (Verilog), block design rebuild sc
 sdk/           Software: doomgeneric, PYNQ-Z2 port (src_port) and sound module (src_sound)
 pc/            Keyboard / gamepad bridge (Python) that sends key events over the UART
 sd/            Contents of the microSD card
-docs/          Lab guide and source file description (PDF), plus their sources (docs/fuentes)
+docs/          Lab guide and source file description (PDF)
 ```
 
 ## Requirements
@@ -53,18 +53,6 @@ docs/          Lab guide and source file description (PDF), plus their sources (
 - PYNQ-Z2 board, microSD card formatted as FAT32, and an HDMI TV or monitor
 - Python 3 with `pygame-ce` and `pyserial` (for keyboard or gamepad control)
 - `DOOM1.WAD` (shareware v1.9, 4,196,020 bytes, SHA-1 `5b2e249b9c5133ec987b3ea77596381dc0d6bc1d`). It is not included; the download link is in the lab guide.
-
-## Rebuilding the PDFs
-
-```
-pip install weasyprint pyphen
-cd docs/fuentes
-python figs.py
-python build_guide_en.py
-python build_files_en.py
-```
-
-The PDFs use the Inter and DejaVu Sans Mono fonts; if they are not installed, WeasyPrint falls back to other fonts.
 
 ## Licences
 
