@@ -83,7 +83,7 @@ Probado con Vivado y Xilinx SDK 2018.2 en Windows y una placa TUL PYNQ-Z2.
 
 ## Contexto
 
-Proyecto personal desarrollado durante el Máster Multinacional en Microelectrónica de la Universitat de València. No forma parte de ninguna asignatura. La PYNQ-Z2 es la placa que se usa en la asignatura de Sistemas Embebidos del máster, y el proyecto fue una forma de practicar lo que se estaba aprendiendo. El desarrollo llevó unas 20 horas de trabajo.
+Proyecto personal desarrollado durante el Máster Multinacional en Microelectrónica de la Universitat de València. No forma parte de ninguna asignatura. La PYNQ-Z2 es la placa que se usa en la asignatura de Sistemas Embebidos del máster, y el proyecto fue una forma de practicar lo que se estaba aprendiendo. Desarrollarlo, con la depuración, la documentación y el repositorio de GitHub incluidos, llevó unas 20 horas. Reproducirlo siguiendo el guion lleva unas 5–7 horas; el guion indica la duración estimada de cada etapa.
 
 ## Autoría y origen del material
 
