@@ -83,7 +83,7 @@ Tested with Vivado and Xilinx SDK 2018.2 on Windows and a TUL PYNQ-Z2 board.
 
 ## Context
 
-Personal project developed while studying the Multinational Master's Degree in Microelectronics at the Universitat de València. It is not part of any course assignment. The PYNQ-Z2 is the board used in the master's Embedded Systems course, and the project was a way to practise what was being learned.
+Personal project developed while studying the Multinational Master's Degree in Microelectronics at the Universitat de València. It is not part of any course assignment. The PYNQ-Z2 is the board used in the master's Embedded Systems course, and the project was a way to practise what was being learned. It took about 20 hours of work.
 
 ## Authorship and origin of the material
 
